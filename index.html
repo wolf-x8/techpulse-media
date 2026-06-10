@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TechPulse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>TechPulse Media</h1>
+<button onclick="toggleTheme()">🌙</button>
+</header>
+
+<input id="search" placeholder="ابحث عن خبر...">
+
+<nav>
+<button onclick="filter('all')">الكل</button>
+<button onclick="filter('tech')">تقنية</button>
+<button onclick="filter('gaming')">ألعاب</button>
+</nav>
+
+<section id="news"></section>
+
+<script src="app.js"></script>
+</body>
+</html>
